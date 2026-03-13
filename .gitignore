@@ -1,0 +1,47 @@
+# Atmel Studio / Visual Studio generated files
+*.atsuo
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.ncb
+*.opendb
+*.opensdf
+*.sdf
+*.cachefile
+
+# Atmel Studio build output
+Debug/
+Release/
+*.hex
+*.elf
+*.map
+*.lss
+*.eep
+*.srec
+
+# Atmel Studio project user-specific files
+*.componentinfo.xml
+
+# Atmel Studio temp/backup files
+*.bak
+*.tmp
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Arduino build cache
+build/
+.arduino*/
+
+# IDE
+.vscode/
+*.code-workspace
